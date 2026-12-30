@@ -1,6 +1,6 @@
 DAY 3
 
-Github=codeki online almari + dukan ki khidki
+Github=code ki online almari + dukan ki khidki
 Repo =ek project ka dabba ,mera Repo AI LEARNING
 Commit+ye version save karo 
 Publish/Push = laptop se onlline bhejo 
