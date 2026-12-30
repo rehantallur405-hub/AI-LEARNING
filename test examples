@@ -1,8 +1,8 @@
 customer_name =input("apka naam kya hai")
 print("hello",customer_name)
-need=input("konsa gym plan chahiye ")
-print("golden gym plan ")
-if need=="gym training":
-    print("core gym training ")
+need=input("konsa gym plan chahiye? golden y normal? ")
+print("golden gym plan")
+if need=="golden":
+    print(" golden gym plan 1000 rupees hai ")
 else :
-    print("fees 1000 hai gym ka")
+    print("normal plan fees 800 rupees hai")
