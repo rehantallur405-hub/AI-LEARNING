@@ -1,0 +1,8 @@
+customer_name =input("apka naam kya hai")
+print("hello",customer_name)
+need=input("konsa gym plan chahiye ")
+print("golden gym plan ")
+if need=="gym training":
+    print("core gym training ")
+else :
+    print("fees 1000 hai gym ka")

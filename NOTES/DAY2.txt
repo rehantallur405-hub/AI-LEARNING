@@ -1,0 +1,8 @@
+day 2
+promt:kaun,kya kam,kya jankari,jawab kaisa
+vs code=notebook,pyton=engine
+print=screen par dikhao
+variable =dabba,name="rehan",fee =1000
+input+pooco,jawab dabbe me save karo
+if= agar,else =warna,== = barabar hai kya 
+if ke niche 4 space chhodna =indetation
